@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — StubMint: Invoice &amp; Estimate | ZyphixStudios</title>
+  <meta name="description" content="Privacy Policy for StubMint: Invoice &amp; Estimate by ZyphixStudios. Offline-first invoice and estimate app with zero ads, zero telemetry, and no user accounts." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <svg width="32" height="32" viewBox="0 0 108 108" aria-hidden="true">
+          <rect width="108" height="108" rx="24" fill="#0369A1" />
+          <path d="M34,26 L62,26 L74,38 L74,78 C74,80.2 72.2,82 70,82 L34,82 C31.8,82 30,80.2 30,78 L30,30 C30,27.8 31.8,26 34,26 Z" fill="#FFFFFF" />
+          <path d="M62,26 L62,38 L74,38 Z" fill="#BAE6FD" />
+          <circle cx="66" cy="73" r="11" fill="#38BDF8" />
+        </svg>
+        <span>StubMint</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html" aria-current="page">Privacy</a>
+        <a href="terms-of-service.html">Terms</a>
+        <a href="eula.html">EULA</a>
+        <a href="purchases-and-refunds.html">Pro &amp; Refunds</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-shell">
+    <div class="container">
+      <article class="doc-card">
+        <span class="eyebrow">Legal &amp; Compliance</span>
+        <h1>Privacy Policy</h1>
+        <div class="doc-meta">
+          <span><strong>Effective Date:</strong> December 11, 2026</span>
+          <span><strong>Developer:</strong> ZyphixStudios</span>
+          <span><strong>Package:</strong> <code>com.zyphixstudios.stubmint</code></span>
+          <span><strong>Contact:</strong> <a href="mailto:zyphixstudios+support@gmail.com">zyphixstudios+support@gmail.com</a></span>
+        </div>
+
+        <h2>1. Offline-First Architecture</h2>
+        <p>ZyphixStudios built <strong>StubMint: Invoice &amp; Estimate</strong> ("StubMint") as a strictly offline-first business utility:</p>
+        <ul>
+          <li><strong>No Accounts or Sign-In:</strong> You never create a username, password, or cloud account to use StubMint.</li>
+          <li><strong>No ZyphixStudios Servers:</strong> ZyphixStudios does not operate remote servers, databases, or cloud sync infrastructure for your invoices, clients, or payments.</li>
+          <li><strong>No Ads or Behavioral Trackers:</strong> StubMint contains zero advertising SDKs, zero analytics SDKs, and zero telemetry crash trackers.</li>
+        </ul>
+
+        <h2>2. Data Stored on Your Device</h2>
+        <p>All records you create—business profiles, logos, client contacts, catalog items, invoices, estimates, line items, discounts, manual payment logs, digital signatures, photo attachments, and settings—are saved locally in private on-device application storage (Room SQLite database, DataStore preferences, and private internal files).</p>
+        <p>Android system cloud auto-backup is explicitly disabled (<code>android:allowBackup="false"</code>) so sensitive financial files do not leave your device automatically.</p>
+
+        <h2>3. Permissions &amp; Android APIs</h2>
+        <ul>
+          <li><strong>Biometric Authentication (<code>USE_BIOMETRIC</code>):</strong> Used only when you turn on Biometric App Lock in Settings. Authentication runs locally through Android <code>BiometricPrompt</code>; StubMint never accesses or stores biometric data or lock PINs.</li>
+          <li><strong>Android System Photo Picker:</strong> When adding logos or invoice photos, StubMint uses the zero-permission Android Photo Picker and strips EXIF metadata from attached photos. Broad storage permissions are never requested.</li>
+          <li><strong>User-Selected Exports &amp; Backups:</strong> Saving PDFs, CSVs, or backup archives (<code>.stubmint.zip</code> / <code>.stubmint.enc</code>) uses Android's Storage Access Framework so only files you choose are read or written.</li>
+        </ul>
+
+        <h2>4. Google Play Billing (Lifetime Pro)</h2>
+        <p>StubMint offers an optional one-time in-app purchase (<strong>Lifetime Pro</strong>, SKU <code>stubmint_pro_lifetime</code>) processed by <strong>Google Play Billing</strong>. When checking localized pricing, purchasing, or restoring Pro ownership, Google Play Billing uses Google network permissions bundled with the Play Billing library to communicate with Google Play Services.</p>
+        <p>Payment methods and billing records are processed solely by Google LLC under the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>. StubMint caches your purchase token locally with Android Keystore HMAC verification to preserve offline Pro access.</p>
+
+        <h2>5. Backups, Encryption &amp; Third-Party Sharing</h2>
+        <p>You may export either unencrypted <code>.stubmint.zip</code> archives (with SHA-256 attachment checksums) or password-encrypted <code>.stubmint.enc</code> archives protected locally via <strong>AES-256-GCM</strong> and <strong>PBKDF2-HMAC-SHA256</strong>. Backup passwords are never stored or transmitted and cannot be recovered by ZyphixStudios if forgotten.</p>
+        <p>When you share PDFs, CSVs, payment reminders, or backups to email or third-party cloud apps, those services handle the shared files under their own privacy policies.</p>
+
+        <h2>6. Security &amp; Data Retention</h2>
+        <p>While StubMint applies Android private app storage, Keystore integrity verification, EXIF stripping, and optional AES-256-GCM backup encryption, no device storage is immune from unauthorized physical access on an unlocked device or unencrypted third-party backups. Your data remains on your device until you delete records, use <strong>Delete All Local Business Data</strong> in Settings, clear app storage, or uninstall StubMint.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>StubMint is designed for adult freelancers, contractors, and business operators (18+) and does not knowingly collect personal information from children.</p>
+
+        <h2>8. Contact</h2>
+        <p>Questions about this Privacy Policy can be emailed to <a href="mailto:zyphixstudios+support@gmail.com">zyphixstudios+support@gmail.com</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div>ZyphixStudios • <a href="mailto:zyphixstudios+support@gmail.com">zyphixstudios+support@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms-of-service.html">Terms</a>
+        <a href="eula.html">EULA</a>
+        <a href="purchases-and-refunds.html">Pro &amp; Refunds</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
